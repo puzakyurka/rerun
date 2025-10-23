@@ -1,0 +1,25 @@
+{
+    "name": "Diane Fisher",
+    "age": 31,
+    "address": {
+        "street": "Kelsey Coves",
+        "city": "Larrymouth",
+        "state": "Alaska",
+        "zip": "11261"
+    },
+    "contact": {
+        "phone": "381-993-1274",
+        "servicePhone": "800538798"
+    },
+    "birthday": "1994-13-08",
+    "ip": "202.179.30.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor born vote get him there. Game break item thank eight follow our economic. Quite food character shake company. Lawyer minute feel beyond window.",
+        "bio": "Gas officer other do party or. Concern world member check enough. Evidence eye nice including because hold.\nBaby hard statement white deep tell move."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
