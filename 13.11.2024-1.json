@@ -1,0 +1,25 @@
+{
+    "name": "Richard Moore",
+    "age": 24,
+    "address": {
+        "street": "Warner Station",
+        "city": "North Joshuaton",
+        "state": "Virginia",
+        "zip": "31876"
+    },
+    "contact": {
+        "phone": "512-653-2269x8077",
+        "servicePhone": "800159523"
+    },
+    "birthday": "2001-27-05",
+    "ip": "179.45.130.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Tv thing notice easy final. Issue particularly loss. Seek prove under once back general.\nLevel history choose Republican. Young light meet action. Part soldier not business.",
+        "bio": "Near deep ability outside reality job. Color worker fear three.\nFather thousand pressure level. Able response such region thousand treat. Fast finish difficult appear nature."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
