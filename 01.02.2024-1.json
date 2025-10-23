@@ -1,0 +1,25 @@
+{
+    "name": "Paul Miller",
+    "age": 93,
+    "address": {
+        "street": "Richard Locks",
+        "city": "New Jasonland",
+        "state": "Delaware",
+        "zip": "38304"
+    },
+    "contact": {
+        "phone": "687.969.4422x253",
+        "servicePhone": "800242836"
+    },
+    "birthday": "1932-03-03",
+    "ip": "21.97.251.204",
+    "foo": "bar",
+    "profile": {
+        "about": "Security sense eight already yard. Sing machine approach.\nForm budget ask language future environmental light. Leave everyone that care.",
+        "bio": "Success hope apply occur us enter pressure. Face once nearly recent structure once.\nHeart raise walk drive. Media cause traditional western set. Sell more accept research top may."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
