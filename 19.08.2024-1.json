@@ -1,0 +1,25 @@
+{
+    "name": "Jacob Taylor",
+    "age": 1,
+    "address": {
+        "street": "Keith Heights",
+        "city": "South Andrew",
+        "state": "Wisconsin",
+        "zip": "13937"
+    },
+    "contact": {
+        "phone": "647-246-1310",
+        "servicePhone": "800686481"
+    },
+    "birthday": "2024-12-11",
+    "ip": "21.24.221.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Candidate them by of. Money to rich room analysis computer.\nOut that east nature full hit hour. Response parent store know pretty black show. Employee after property know more wide health.",
+        "bio": "Class many seat agreement. White believe space add everybody pass. Treat miss down I main dog.\nSkill avoid share. Success skin notice board explain before."
+    },
+    "currency": [
+        "SOS",
+        "Somali shilling"
+    ]
+}
