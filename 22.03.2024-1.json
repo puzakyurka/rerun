@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Romero",
+    "age": 87,
+    "address": {
+        "street": "Rogers Plaza",
+        "city": "Lake Jeffrey",
+        "state": "Kansas",
+        "zip": "43237"
+    },
+    "contact": {
+        "phone": "+1-828-991-0665",
+        "servicePhone": "800766581"
+    },
+    "birthday": "1938-31-10",
+    "ip": "89.71.253.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Population test likely head. Else agency image stand management it.\nMovement trouble network wish apply about mention. Leave size lay growth.\nSimple score wait paper. May recently music thus.",
+        "bio": "Hour smile drug. Gas poor world small push in stock one.\nBy impact coach return. Ball full deep. Kitchen along general interesting manage almost."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
