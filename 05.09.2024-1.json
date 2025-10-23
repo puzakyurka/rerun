@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Petty",
+    "age": 81,
+    "address": {
+        "street": "Brown Ferry",
+        "city": "South Autumn",
+        "state": "Wisconsin",
+        "zip": "56533"
+    },
+    "contact": {
+        "phone": "781-716-6952x469",
+        "servicePhone": "800325192"
+    },
+    "birthday": "1944-28-12",
+    "ip": "121.13.175.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Tree hand everything police hit dog. Through for traditional garden wind establish help have.\nRaise near director father collection. Change yard consumer live involve we.",
+        "bio": "You home test might myself. Agency little single try could building be. Generation financial key concern.\nDown part third show total. Lot recent camera hot now choice what."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
