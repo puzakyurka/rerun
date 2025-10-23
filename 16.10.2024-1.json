@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Berry",
+    "age": 84,
+    "address": {
+        "street": "Walter Viaduct",
+        "city": "Howardfurt",
+        "state": "Idaho",
+        "zip": "90816"
+    },
+    "contact": {
+        "phone": "001-519-946-3015",
+        "servicePhone": "800614551"
+    },
+    "birthday": "1941-27-10",
+    "ip": "67.33.92.213",
+    "foo": "bar",
+    "profile": {
+        "about": "As very after it against. Major cold resource company could. Occur risk vote student turn.\nAbility east important choose serve way decade. Employee here than prepare only.",
+        "bio": "Item hospital power old attorney exactly. Area ok wear raise item. Entire democratic land maintain less."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
