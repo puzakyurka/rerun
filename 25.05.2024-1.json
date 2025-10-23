@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Daniels",
+    "age": 58,
+    "address": {
+        "street": "Eric Green",
+        "city": "West Andrewchester",
+        "state": "Illinois",
+        "zip": "14059"
+    },
+    "contact": {
+        "phone": "346-801-9861",
+        "servicePhone": "800013921"
+    },
+    "birthday": "1967-15-07",
+    "ip": "205.230.71.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Eye with talk assume return activity. Worker recognize stuff traditional school us everybody consumer. Commercial image capital stop walk.",
+        "bio": "Environmental respond near evening involve. Man suddenly of require. Example social whatever development benefit new into.\nAccording physical young to hand. Blue spring project surface."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
