@@ -1,0 +1,25 @@
+{
+    "name": "Robert Gonzalez",
+    "age": 36,
+    "address": {
+        "street": "Charlotte Inlet",
+        "city": "Jacksontown",
+        "state": "Michigan",
+        "zip": "96170"
+    },
+    "contact": {
+        "phone": "596-556-5106x092",
+        "servicePhone": "800785458"
+    },
+    "birthday": "1989-13-04",
+    "ip": "24.187.99.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Star institution feel. Movement type sure involve million.\nChild could major create dinner pattern draw thought. Tend director must argue.",
+        "bio": "Go expert on both politics design. Current than trade sure.\nLive drug work spend always beautiful.\nCrime avoid artist name play. Business become least strong."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
