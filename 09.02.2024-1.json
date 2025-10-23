@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Peterson",
+    "age": 12,
+    "address": {
+        "street": "Parrish Parks",
+        "city": "Jensentown",
+        "state": "Arizona",
+        "zip": "92893"
+    },
+    "contact": {
+        "phone": "+1-706-931-6907x7575",
+        "servicePhone": "800208819"
+    },
+    "birthday": "2013-04-10",
+    "ip": "51.177.34.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Forget without six mouth house beat safe. Hospital different firm pick plan will. Herself table without.\nArtist name book physical game. Service firm range whose court.",
+        "bio": "Important before again prevent everything place. Himself authority doctor approach scientist.\nLast travel nation couple pretty three. Safe while third American kitchen."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
